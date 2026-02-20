@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Dancing+Script:wght@400..700&family=Gravitas+One&family=Playfair+Display:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Raleway", sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('img/ChatGPT\ Image\ 14\ de\ fev.\ de\ 2026\,\ 18_56_15.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.conteiner{
+    width: 400px;
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 10px;
+    color:rgb(255, 255, 255);
+    padding: 15px 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    backdrop-filter: blur(6px);
+    
+
+        h1{
+            color: #ffffff;
+            font-size: 2.3rem;
+            text-align: center;
+        }
+        .icon{
+            display: flex;
+            justify-content: center;
+            padding: 20px 0 0;
+
+            i{
+                background-color: #c6c4c4;
+                padding: 10px 15px;
+                border-radius: 50px;
+                font-size: 50px;
+            }
+    }
+        .input-box{
+            position: relative;
+            width: 100%;
+            height: 50px;
+            margin: 16px 0;
+                
+                input{
+                    width: 100%;
+                    height: 100%;
+                    background-color: transparent;
+                    border-radius: 40px;
+                    outline: none;
+                    border: 2px solid rgba(255, 255, 255, .2);
+                    font-size: 16px;
+                    color: #fff;
+                    padding: 20px 45px 20px 20px;
+
+                       
+                } 
+           ::placeholder{
+            color: #c6c4c4;
+           }
+        }
+        .remember-forgot{
+            display: flex;
+            justify-content: space-between;
+            margin: -8px 0 15px;
+            
+                label input{
+                    accent-color: #fff;
+                    font-size: 12px;
+                }
+                
+            
+        }
+        .btns{
+            display: flex;
+            justify-content: center;
+            gap:25px
+        }
+        .cadastro-btn{
+            height: 70%;
+            width: 40%;
+            background-color: #e00bf0;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 16px;
+            color: #fff;
+            font-weight: 600;
+            padding: 9px 0;
+            margin-top: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+            transition: 0.5s;
+                
+        }
+        .cadastro-btn:hover, .voltar-btn:hover{
+                    background-color: transparent;
+                    border: 2px solid  rgba(255, 255, 255, .2);
+                    box-shadow: 0  0 2px 2px #fa60f273;
+                }
+
+        .voltar-btn{
+            height: 50%;
+            width: 40%;
+            background-color: #f9e4fb;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 16px;
+            color:  #e00bf0;
+            font-weight: 600;
+            padding: 9px 0;
+            margin-top: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+            transition: 0.5s;
+                
+        }
+        .cadastro-link{
+            font-size: 12px;
+            text-align: center;
+            margin: 20px 0 15px;
+
+                a{
+                    text-decoration: none;
+                    font-weight: 600;
+                    color: #f70ef3;
+                    
+                }
+                a:hover{
+                  text-decoration: underline;  
+                }
+        }
+}
